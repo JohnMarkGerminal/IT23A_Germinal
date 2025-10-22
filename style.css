@@ -1,0 +1,59 @@
+/* Basic Page Setup */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212; /* dark background */
+  color: #e0e0e0; /* light gray text */
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Header Style */
+header {
+  background-color: #1f1f1f; /* slightly lighter dark */
+  color: #1db954; /* green accent for text */
+  padding: 20px;
+}
+
+/* Headings and Links */
+h1, h2 {
+  color: #1db954; /* Spotify green accent */
+}
+
+a {
+  color: #1db954;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #1ed760; /* lighter green hover */
+}
+
+
+/* Button */
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #1db954;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #1ed760;
+}
+
+/* Footer */
+footer {
+  background-color: #000;
+  color: #888;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
